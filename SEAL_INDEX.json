@@ -1,0 +1,118 @@
+{
+ "schema": "cain42.omega_publication_seals.subset.v1",
+ "meaning": "The OMEGA seal recorded for each bundle in this repository, copied from the public seal index. A seal certifies that CAIN-42 re-ran the bundle's own verifier and the IP guard at sealed_at; it is not proof the claim is true.",
+ "seals": {
+  "vwt-value-weight-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/vwt-value-weight-2026-11-29/",
+   "decision_id": "fd_c9f0ab54d2f440b491d35cff",
+   "ip_flagged": 0,
+   "merkle_root": "e0627d85e6ac9ed0e6663cc53eef956b69df93a78faecec1e2b48f3b42533443",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000836",
+   "seal_number": 836,
+   "sealed_at": "2026-11-28T22:19:37Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  },
+  "reg-denominator-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/reg-denominator-2026-11-28/",
+   "decision_id": "fd_0655577e97c44b35bd42c4e5",
+   "ip_flagged": 0,
+   "merkle_root": "24f1f342157429dac245e5366f52391c78dc00ec4e417dfd5a9148f44267b974",
+   "seal_label": "OMEGA-000000816",
+   "seal_number": 816,
+   "sealed_at": "2026-11-28T20:54:33Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_reg_offline.py: exit 0 \u00b7 59/59 checks passed"
+  },
+  "pcg-proxy-constraint-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/pcg-proxy-constraint-2026-11-28/",
+   "decision_id": "fd_967125cc48e0417ca0a9a3ee",
+   "ip_flagged": 0,
+   "merkle_root": "28483b82a5b6d9e900b0c55c215985365b71f9c2c4adb8d011e953de377774ed",
+   "seal_label": "OMEGA-000000830",
+   "seal_number": 830,
+   "sealed_at": "2026-11-28T21:53:51Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_pcg_offline.py: exit 0 \u00b7 367/367 checks passed"
+  },
+  "man-trial-manifest-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/man-trial-manifest-2026-11-29/",
+   "decision_id": "fd_06660c0ebafe4b95917eb3d5",
+   "ip_flagged": 0,
+   "merkle_root": "cd004503a3d1306106e140bee07d6b764b5c209af23187ccd84849f38732ce92",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000823",
+   "seal_number": 823,
+   "sealed_at": "2026-11-28T21:21:25Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  },
+  "imb-input-manifest-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/imb-input-manifest-2026-11-29/",
+   "decision_id": "fd_feb965f53c9144dbaad7e7ae",
+   "ip_flagged": 0,
+   "merkle_root": "59c166743892ed620bcceb58514dac839ea5e9fd507d17eb022ac7feae7d5e1f",
+   "seal_label": "OMEGA-000000831",
+   "seal_number": 831,
+   "sealed_at": "2026-11-28T21:58:38Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_imb_offline.py: exit 0 \u00b7 61/61 checks passed"
+  },
+  "gmy-assurance-succession-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/gmy-assurance-succession-2026-11-29/",
+   "decision_id": "fd_2d7ced8bf2e14be99644c383",
+   "ip_flagged": 0,
+   "merkle_root": "5300a26c35eca9c80c8d6e62b8991d21ff0923a108219b6fa5ee1f06fe087c2d",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000838",
+   "seal_number": 838,
+   "sealed_at": "2026-11-28T22:21:54Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  },
+  "gbd-global-registry-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/gbd-global-registry-2026-11-28/",
+   "decision_id": "fd_e9ca6bfe55574cbaafa10280",
+   "ip_flagged": 0,
+   "merkle_root": "5563be9da1ca8bda01ee8cad5aad7f85b3c0fc5fb481696e4f7e083c265a834e",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000835",
+   "seal_number": 835,
+   "sealed_at": "2026-11-28T22:18:36Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  },
+  "exs-experiment-set-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/exs-experiment-set-2026-11-28/",
+   "decision_id": "fd_4d5f9ce09a3b4b6cb7b40afb",
+   "ip_flagged": 0,
+   "merkle_root": "0af42b68f2ce39943d7927dfe896be749b1ee568e24ff63831f329841e7dad25",
+   "seal_label": "OMEGA-000000814",
+   "seal_number": 814,
+   "sealed_at": "2026-11-28T20:31:34Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_exs_offline.py: exit 0 \u00b7 143/143 checks passed"
+  },
+  "cba-confirmation-allocation-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/cba-confirmation-allocation-2026-11-28/",
+   "decision_id": "fd_540cd8244bb544a7bed5d78e",
+   "ip_flagged": 0,
+   "merkle_root": "2f0a8566097d5a4dab73811b504523728347ce76334d2cce564f350cff66bc08",
+   "seal_label": "OMEGA-000000813",
+   "seal_number": 813,
+   "sealed_at": "2026-11-28T20:28:04Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_cba_offline.py: exit 0 \u00b7 280/280 checks passed"
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 9,
+  "PASS": 9,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 9,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "cba-confirmation-allocation-2026-11-28",
+   "seal": "OMEGA-000000813",
+   "listing": "MANIFEST.json",
+   "files_verified": 15,
+   "verifier": "verify_cba_offline.py",
+   "tail": "280/280 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.88
+  },
+  {
+   "bundle": "exs-experiment-set-2026-11-28",
+   "seal": "OMEGA-000000814",
+   "listing": "MANIFEST.json",
+   "files_verified": 15,
+   "verifier": "verify_exs_offline.py",
+   "tail": "143/143 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 37.5
+  },
+  {
+   "bundle": "gbd-global-registry-2026-11-28",
+   "seal": "OMEGA-000000835",
+   "listing": "MANIFEST.json",
+   "files_verified": 15,
+   "verifier": "verify_gbd_offline.py",
+   "tail": "81/81 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 23.8
+  },
+  {
+   "bundle": "gmy-assurance-succession-2026-11-29",
+   "seal": "OMEGA-000000838",
+   "listing": "MANIFEST.json",
+   "files_verified": 3,
+   "verifier": "verify_gmy_offline.py",
+   "tail": "verdict CERTIFICATE_SUCCESSOR_VERIFIED",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.12
+  },
+  {
+   "bundle": "imb-input-manifest-2026-11-29",
+   "seal": "OMEGA-000000831",
+   "listing": "MANIFEST.json",
+   "files_verified": 15,
+   "verifier": "verify_imb_offline.py",
+   "tail": "61/61 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 8.16
+  },
+  {
+   "bundle": "man-trial-manifest-2026-11-29",
+   "seal": "OMEGA-000000823",
+   "listing": "MANIFEST.json",
+   "files_verified": 15,
+   "verifier": "verify_man_offline.py",
+   "tail": "78/78 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 6.15
+  },
+  {
+   "bundle": "pcg-proxy-constraint-2026-11-28",
+   "seal": "OMEGA-000000830",
+   "listing": "MANIFEST.json",
+   "files_verified": 15,
+   "verifier": "verify_pcg_offline.py",
+   "tail": "367/367 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.72
+  },
+  {
+   "bundle": "reg-denominator-2026-11-28",
+   "seal": "OMEGA-000000816",
+   "listing": "MANIFEST.json",
+   "files_verified": 17,
+   "verifier": "verify_reg_offline.py",
+   "tail": "59/59 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 4.29
+  },
+  {
+   "bundle": "vwt-value-weight-2026-11-29",
+   "seal": "OMEGA-000000836",
+   "listing": "MANIFEST.json",
+   "files_verified": 15,
+   "verifier": "verify_vwt_offline.py",
+   "tail": "413/413 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.22
+  }
+ ]
+}
